@@ -1,28 +1,9 @@
 {
-  "rewrites": [
+  "redirects": [
     {
-      "source": "/(.*)",
-      "destination": "/mantenimiento.html"
-    },
-    {
-      "source": "/impressum",
-      "destination": "/api/impressum"
-    },
-    {
-      "source": "/impressum.html",
-      "destination": "/api/impressum"
-    },
-    {
-      "source": "/datenschutz",
-      "destination": "/api/datenschutz"
-    },
-    {
-      "source": "/datenschutz.html",
-      "destination": "/api/datenschutz"
-    },
-    {
-      "source": "/privacidad",
-      "destination": "/api/datenschutz"
+      "source": "/((?!mantenimiento\\.html).*)",
+      "destination": "/mantenimiento.html",
+      "statusCode": 307
     }
   ],
   "headers": [
