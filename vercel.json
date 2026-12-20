@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/(.*)",
+      "destination": "/mantenimiento.html"
+    },
+    {
       "source": "/impressum",
       "destination": "/api/impressum"
     },
